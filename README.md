@@ -28,7 +28,7 @@
 - 🏫 **College:** SISTec
 - 📍 **Location:** Gandhi Nagar
 - 💡 **Interested in:** Web development, software projects, and learning new tools
-- 🚀 **Projects:**  Omi
+- 🚀 **Featured project:** [Omi](https://github.com/dhruvmishrath-debug/omi-)
 - 📂 **Explore my repositories:** [github.com/dhruvmishrath-debug](https://github.com/dhruvmishrath-debug)
 
 ---
@@ -54,12 +54,8 @@
 
 <div align="center">
 
-<a href="https://github.com/dhruvmishrath-debug/REPLACE-WITH-KUSHI-REPO">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin?username=dhruvmishrath-debug&repo=REPLACE-WITH-KUSHI-REPO&bg_color=151527&border_color=34304B&title_color=C4B5FD&text_color=A1A1B5&icon_color=8B5CF6&border_radius=8" alt="Kushi project card" />
-</a>
-&nbsp;
-<a href="https://github.com/dhruvmishrath-debug/REPLACE-WITH-OMI-REPO">
-  <img src="https://github-readme-stats-fast.vercel.app/api/pin?username=dhruvmishrath-debug&repo=REPLACE-WITH-OMI-REPO&bg_color=151527&border_color=34304B&title_color=C4B5FD&text_color=A1A1B5&icon_color=8B5CF6&border_radius=8" alt="Omi project card" />
+<a href="https://github.com/dhruvmishrath-debug/omi-">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvmishrath-debug&repo=omi-&theme=tokyonight&hide_border=true" alt="Omi project card" />
 </a>
 
 </div>
@@ -68,8 +64,7 @@
 
 | Project | About | Link |
 | :--- | :--- | :---: |
-| **Kushi** | Add a short description of what Kushi does and what you built. | [View project](https://github.com/dhruvmishrath-debug/REPLACE-WITH-KUSHI-REPO) |
-| **Omi** | Add a short description of what Omi does and what you built. | [View project](https://github.com/dhruvmishrath-debug/REPLACE-WITH-OMI-REPO) |
+| **Omi** | Explore my Omi project repository. | [View project](https://github.com/dhruvmishrath-debug/omi-) |
 
 ---
 
@@ -78,11 +73,11 @@
 <div align="center">
 
 <a href="https://github.com/dhruvmishrath-debug">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=dhruvmishrath-debug&show_icons=true&bg_color=151527&border_color=34304B&title_color=C4B5FD&text_color=A1A1B5&icon_color=8B5CF6&border_radius=8" alt="Dhruv's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhruvmishrath-debug&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhruv's GitHub stats" />
 </a>
 &nbsp;
 <a href="https://github.com/dhruvmishrath-debug">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=dhruvmishrath-debug&layout=compact&langs_count=8&bg_color=151527&border_color=34304B&title_color=C4B5FD&text_color=A1A1B5&border_radius=8" alt="Most used languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmishrath-debug&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </a>
 
 <br/><br/>
@@ -104,39 +99,6 @@
     <img alt="Animated snake eating GitHub contribution squares" src="https://raw.githubusercontent.com/dhruvmishrath-debug/dhruvmishrath-debug/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
-
-name: Generate contribution snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Generate snake animation
-        uses: Platane/snk@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish animation
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
 <div align="center">
 
