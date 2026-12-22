@@ -55,7 +55,11 @@
 <div align="center">
 
 <a href="https://github.com/dhruvmishrath-debug/omi-">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvmishrath-debug&repo=omi-&theme=tokyonight&hide_border=true" alt="Omi project card" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=dhruvmishrath-debug&repo=omi-&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=dhruvmishrath-debug&repo=omi-&theme=default&hide_border=true" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=dhruvmishrath-debug&repo=omi-&theme=default&hide_border=true" alt="Omi project card" />
+  </picture>
 </a>
 
 </div>
@@ -73,17 +77,29 @@
 <div align="center">
 
 <a href="https://github.com/dhruvmishrath-debug">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhruvmishrath-debug&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhruv's GitHub stats" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=dhruvmishrath-debug&show_icons=true&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=dhruvmishrath-debug&show_icons=true&theme=default&hide_border=true" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=dhruvmishrath-debug&show_icons=true&theme=default&hide_border=true" alt="Dhruv's GitHub stats" />
+  </picture>
 </a>
 &nbsp;
 <a href="https://github.com/dhruvmishrath-debug">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmishrath-debug&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmishrath-debug&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmishrath-debug&layout=compact&langs_count=8&theme=default&hide_border=true" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhruvmishrath-debug&layout=compact&langs_count=8&theme=default&hide_border=true" alt="Most used languages" />
+  </picture>
 </a>
 
 <br/><br/>
 
 <a href="https://github.com/dhruvmishrath-debug">
-  <img src="https://streak-stats.demolab.com?user=dhruvmishrath-debug&background=151527&border=34304B&stroke=8B5CF6&ring=8B5CF6&fire=8B5CF6&currStreakNum=C4B5FD&sideNums=C4B5FD&currStreakLabel=A78BFA&sideLabels=A78BFA&dates=A1A1B5&border_radius=8" alt="Dhruv's GitHub contribution streak" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=dhruvmishrath-debug&theme=dark&hide_border=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=dhruvmishrath-debug&theme=default&hide_border=true" />
+    <img src="https://streak-stats.demolab.com?user=dhruvmishrath-debug&theme=default&hide_border=true" alt="Dhruv's GitHub contribution streak" />
+  </picture>
 </a>
 
 </div>
